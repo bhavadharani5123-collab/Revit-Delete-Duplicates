@@ -1,0 +1,15 @@
+﻿<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>Delete_Duplicates</Name>
+        <Assembly>Delete_Duplicates\Delete_Duplicates.dll</Assembly>
+        <AddInId>FDB75E65-762F-4B4C-81B7-52B316A33E3B</AddInId>
+        <FullClassName>Delete_Duplicates.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription></VendorDescription>
+        <VendorEmail></VendorEmail>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>Delete_Duplicates</ContextName>
+    </ManifestSettings>
+</RevitAddIns>
